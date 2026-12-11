@@ -57,7 +57,7 @@ routes/web.php
 **Requirements:** PHP 8.1+, Composer, MySQL.
 
 ```bash
-git clone https://github.com/Selvajilo/Attendance-ms.git
+git clone https://github.com/selva-official/Attendance-ms.git
 cd Attendance-ms
 composer install
 cp .env.example .env
@@ -78,4 +78,4 @@ Open http://127.0.0.1:8000 in your browser.
 ## Author
 
 **Selva N**, Full Stack Developer
-[GitHub](https://github.com/Selvajilo) · [LinkedIn](https://linkedin.com/in/selva-n) · [Portfolio](https://selva2807.netlify.app)
+[GitHub](https://github.com/selva-official) · [LinkedIn](https://linkedin.com/in/selva-n) · [Portfolio](https://selva2807.netlify.app)
